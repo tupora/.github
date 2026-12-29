@@ -10,7 +10,7 @@ Cloud-native tools for database operations that carry risk: archiving old data, 
 
 tp-archiver deletes rows, so evaluate it on a copy of your data first.
 
-**[tupora.github.io](https://tupora.github.io/)** explains why each tool exists, how it works and when another tool is the better choice.
+**[tupora.dev](https://tupora.dev/)** explains why each tool exists, how it works and when another tool is the better choice.
 
 ## License
 
